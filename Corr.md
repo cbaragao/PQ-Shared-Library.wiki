@@ -13,7 +13,7 @@ Corr(t as table) as table
 
 ## Example
 ```powerquery
-= pqmath.Corr(Source)
+= Corr(Source)
 ```
 
 ### Result
