@@ -35,7 +35,6 @@ Severity	Protanomaly	Deuteranomaly	Tritanomaly
 0.8		#421C02		#6C3F03		#FF1401
 0.9		#341D01		#644303		#FF1600
 1		#271D01		#5E4703		#FF1401
-...
 ```
 
 ## Metadata
