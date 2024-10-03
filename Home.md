@@ -10,7 +10,7 @@ Power Query is a data connection technology that enables you to discover, connec
 - [Microsoft Power Query Overview](https://docs.microsoft.com/en-us/power-query/power-query-what-is-power-query)
 - [Power Query M Language Specification](https://docs.microsoft.com/en-us/powerquery-m/power-query-m-language-specification)
 - [Power Query in Excel](https://support.microsoft.com/en-us/office/getting-started-with-power-query-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a)
-- [Power Query in Power BI](https://docs.microsoft.com/en-us/power-bi/connect-data/desktop-what-is-power-query)
+- [The Power Query UI](https://learn.microsoft.com/en-us/power-query/power-query-ui)
 
 ## Library Overview
 
