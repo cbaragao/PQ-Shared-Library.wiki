@@ -1,62 +1,58 @@
-﻿# Available Functions
+# Available Functions
 
-This page lists the Power Query functions included in this repository grouped by folder.
-
-## Note
-The previous `sharedmaster` bundling files were removed; functions can be imported individually from the `functions/` folder.
+This page lists the Power Query functions included in this repository, grouped by category.
 
 ## DateTime
-- ConvertToRoundedDateTime
+- [ConvertToRoundedDateTime](ConvertToRoundedDateTime)
 
 ## Geo
-- MeasureBearing
-- MeasureDistance
+- [MeasureBearing](MeasureBearing)
+- [MeasureDistance](MeasureDistance)
 
 ## Math
-- CalculateEWMA
-- GetConfidenceInterval
-- GetErlangC
-- GetFactors
-- NewRandomNumbers
-- TestBenford
+- [CalculateEWMA](CalculateEWMA)
+- [GetConfidenceInterval](GetConfidenceInterval)
+- [GetErlangC](GetErlangC)
+- [GetFactors](GetFactors)
+- [NewRandomNumbers](NewRandomNumbers)
+- [TestBenford](TestBenford)
 
 ## R
-- GetLinearModelCoefficients
-- InvokeLogitPrediction
+- [GetLinearModelCoefficients](GetLinearModelCoefficients)
+- [InvokeLogitPrediction](InvokeLogitPrediction)
 
 ## SQL
-- InvokeSQLQuery
+- [InvokeSQLQuery](InvokeSQLQuery)
 
 ## String
-- ConvertToEncodedText
-- GetFileText
-- RemoveChars
-- RemoveHTMLTags
+- [ConvertListToText](ConvertListToText)
+- [ConvertToEncodedText](ConvertToEncodedText)
+- [GetFileText](GetFileText)
+- [RemoveChars](RemoveChars)
+- [RemoveHTMLTags](RemoveHTMLTags)
+- [SplitAndValidate](SplitAndValidate)
 
-## Tbl
-- AddRandomNumber
-- ConvertColumnToList
-- ConvertDateTimeZoneToDate
-- RoundColumns
-- UpdateColumnNames
+## Table
+- [AddRandomNumber](AddRandomNumber)
+- [ConvertColumnToList](ConvertColumnToList)
+- [ConvertDateTimeZoneToDate](ConvertDateTimeZoneToDate)
+- [RoundColumns](RoundColumns)
+- [UpdateColumnNames](UpdateColumnNames)
 
 ## Utils
-- GetFunctionMetadata
-- NewBatches
-- SelectCase
-- SelectDynamicList
+- [GetFunctionMetadata](GetFunctionMetadata)
+- [NewBatches](NewBatches)
+- [SelectCase](SelectCase)
+- [SelectDynamicList](SelectDynamicList)
 
 ## UX
-- GetColorHue
-- GetColorScheme
-- GetCompColor
-- GetFontColor
-- GetHexValue
-- GetLuminosity
-- GetMedianAspectRatio
-- GetRGBValue
-- TestColorBlindness
-- TestColorContrast
-- TestWebAimContrast
-
-If you want this exported to JSON/CSV or split into per-category pages, tell me and I will generate it.
+- [GetColorHue](GetColorHue)
+- [GetColorScheme](GetColorScheme)
+- [GetCompColor](GetCompColor)
+- [GetHexValue](GetHexValue)
+- [GetLuminosity](GetLuminosity)
+- [GetMedianAspectRatio](GetMedianAspectRatio)
+- [GetRGBValue](GetRGBValue)
+- [TestColorBlindness](TestColorBlindness)
+- [TestColorContrast](TestColorContrast)
+- [TestWebAimContrast](TestWebAimContrast)

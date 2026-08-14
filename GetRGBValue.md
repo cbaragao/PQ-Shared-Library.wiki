@@ -1,34 +1,71 @@
 # GetRGBValue
 
-## Description
-The `GetRGBValue` function converts a hex code to RGB values.
+Home > [UX Functions](UX-Functions) > GetRGBValue
+
+## Summary
+
+Converts a hexadecimal color code to comma-separated RGB values in the 0–255 range.
 
 ## Syntax
-```m
-GetRGBValue(HEX as text) as text
+
+```powerquery
+GetRGBValue(HEX as text, optional culture as nullable text) as text
 ```
 
 ## Parameters
-- `HEX` (text): The hex value of the color.
+
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| HEX | text | Yes | Hex color code in #RRGGBB format. |
+| culture | text | No | Culture string. Defaults to "en-US". |
+
+## Returns
+
+A 	ext string in the format "R,G,B" where each value is a decimal integer (0–255).
 
 ## Example
-### Description
-This converts #FFFFFF to RGB.
 
-### Code
-```m
+```powerquery
 GetRGBValue("#FFFFFF")
 ```
 
-### Result
-```
+Result:
+
+```text
 255,255,255
 ```
 
-## Metadata
-- **Name**: GetRGBValue
-- **Long Description**: This is a function that converts a hex code to RGB values.
-- **Examples**:
-  - **Description**: This converts #FFFFFF to RGB.
-  - **Code**: `GetRGBValue("#FFFFFF")`
-  - **Result**: `255,255,255`
+```powerquery
+GetRGBValue("#FF0000")
+```
+
+Result:
+
+```text
+255,0,0
+```
+
+```powerquery
+GetRGBValue("#E8DDB5")
+```
+
+Result:
+
+```text
+232,221,181
+```
+
+## Notes
+
+This is the inverse of [GetHexValue](GetHexValue). Each hex digit pair is converted to decimal: (first_digit * 16) + second_digit.
+
+## Related Functions
+
+- [GetHexValue](GetHexValue)
+- [GetCompColor](GetCompColor)
+- [GetLuminosity](GetLuminosity)
+
+## Navigation
+
+- [Back to UX Functions](UX-Functions)
+- [Back to Home](Home)

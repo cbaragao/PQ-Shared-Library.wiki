@@ -1,34 +1,63 @@
 # GetCompColor
 
-## Description
-The `GetCompColor` function takes a hex code and returns the complimentary color.
+Home > [UX Functions](UX-Functions) > GetCompColor
+
+## Summary
+
+Calculates the complementary (opposite) color for a given hex color code by inverting the RGB values.
 
 ## Syntax
-```m
-GetCompColor(HEX as text) as text
+
+```powerquery
+GetCompColor(HEX as text, optional culture as nullable text) as text
 ```
 
 ## Parameters
-- `HEX` (text): The hex value of the color.
+
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| HEX | text | Yes | Hex color code in #RRGGBB format. |
+| culture | text | No | Culture string. Defaults to "en-US". |
+
+## Returns
+
+A 	ext hex color code in #RRGGBB format representing the complementary color.
 
 ## Example
-### Description
-This gets the complimentary color for #E8DDB5 (dutch white).
 
-### Code
-```m
-=GetCompColor("#E8DDB5")
+```powerquery
+GetCompColor("#E8DDB5")
 ```
 
-### Result
-```
+Result:
+
+```text
 #17224A
 ```
 
-## Metadata
-- **Name**: GetCompColor
-- **Long Description**: This function takes a hex code and returns the complimentary color.
-- **Examples**:
-  - **Description**: This gets the complimentary color for #E8DDB5 (dutch white).
-  - **Code**: `=GetCompColor("#E8DDB5")`
-  - **Result**: `#17224A`
+```powerquery
+GetCompColor("#FF0000")
+```
+
+Result:
+
+```text
+#00FFFF
+```
+
+## Notes
+
+The complementary color is calculated by inverting each RGB component: 255 - R, 255 - G, 255 - B.
+
+Complementary colors are opposite on the color wheel and produce high contrast — useful for text-on-background design decisions.
+
+## Related Functions
+
+- [GetRGBValue](GetRGBValue)
+- [GetHexValue](GetHexValue)
+- [GetLuminosity](GetLuminosity)
+
+## Navigation
+
+- [Back to UX Functions](UX-Functions)
+- [Back to Home](Home)

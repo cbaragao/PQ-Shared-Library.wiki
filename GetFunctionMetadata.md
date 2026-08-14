@@ -1,51 +1,60 @@
 # GetFunctionMetadata
 
-## Description
-The `GetFunctionMetadata` function takes a function name and return type (name, description, or example) and provides the metadata associated with the function.
+Home > [Utility Functions](Utility-Functions) > GetFunctionMetadata
+
+## Summary
+
+Retrieves metadata (name or description) for a specified Power Query function by name.
 
 ## Syntax
-```m
+
+```powerquery
 GetFunctionMetadata(function_name as text, return as text) as text
 ```
 
 ## Parameters
-- `function_name` (text): The name of the function for which to retrieve metadata.
-- `return` (text): The type of metadata to return. Valid values are "name", "description", and "example".
+
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+| function_name | text | Yes | The name of the function to look up (e.g., "Table.SelectRows"). |
+| return | text | Yes | The metadata field to return: "name" or "description". |
+
+## Returns
+
+A 	ext value containing the requested metadata for the function. Returns "Invalid return parameter value provided" if eturn is not "name" or "description".
 
 ## Example
-### Description
-Get the name of a function.
 
-### Code
-```m
-=GetFunctionMetadata("Table.SelectRows", "name")
+```powerquery
+GetFunctionMetadata("Table.SelectRows", "name")
 ```
 
-### Result
-```
+Result:
+
+```text
 Table.SelectRows
 ```
 
-### Description
-Get the description of a function.
-
-### Code
-```m
-=GetFunctionMetadata("Table.SelectRows", "description")
+```powerquery
+GetFunctionMetadata("Table.SelectRows", "description")
 ```
 
-### Result
-```
+Result:
+
+```text
 Returns a table that contains only the rows that match a condition.
 ```
 
-## Metadata
-- **Name**: GetFunctionMetadata
-- **Long Description**: This function takes a function name and return type (name, description, or example) and provides the metadata associated with the function.
-- **Examples**:
-  - **Description**: Get the name of a function.
-  - **Code**: `=GetFunctionMetadata("Table.SelectRows", "name")`
-  - **Result**: `Table.SelectRows`
-  - **Description**: Get the description of a function.
-  - **Code**: `=GetFunctionMetadata("Table.SelectRows", "description")`
-  - **Result**: `Returns a table that contains only the rows that match a condition.`
+## Notes
+
+Uses #shared to access all available functions in the current environment and reads their Documentation.Name and Documentation.Description metadata fields.
+
+## Related Functions
+
+- [SelectCase](SelectCase)
+- [SelectDynamicList](SelectDynamicList)
+
+## Navigation
+
+- [Back to Utility Functions](Utility-Functions)
+- [Back to Home](Home)
