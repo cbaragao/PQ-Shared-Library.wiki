@@ -21,7 +21,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [Math Functions](Math-Functions) | 6 | Statistics, probability, and math |
 | [R Functions](R-Functions) | 2 | R-integrated regression and prediction |
 | [SQL Functions](SQL-Functions) | 1 | Native SQL query execution |
-| [String Functions](String-Functions) | 6 | Text manipulation and encoding |
+| [String Functions](String-Functions) | 7 | Text manipulation and encoding |
 | [Table Functions](Table-Functions) | 5 | Table transformation and enrichment |
 | [Utility Functions](Utility-Functions) | 4 | Control flow, batching, and metadata |
 | [UX Functions](UX-Functions) | 10 | Color analysis and accessibility testing |
@@ -62,6 +62,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [SelectCase](SelectCase) | Utility | Evaluates predicates and returns the matching result (switch/case). |
 | [SelectDynamicList](SelectDynamicList) | Utility | Selects items from a list using individual values or range notation. |
 | [SplitAndValidate](SplitAndValidate) | String | Splits text and validates each segment against named pattern rules. |
+| [SplitByCharacterType](SplitByCharacterType) | String | Tokenizes text into runs of Alpha, Numeric, and Special characters. |
 | [TestBenford](TestBenford) | Math | Tests whether a number follows Benford's Law. |
 | [TestColorBlindness](TestColorBlindness) | UX | Simulates how a color appears under different color blindness types. |
 | [TestColorContrast](TestColorContrast) | UX | Tests if two colors meet the WCAG AA contrast ratio standard. |

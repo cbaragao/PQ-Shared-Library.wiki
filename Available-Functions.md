@@ -31,6 +31,7 @@ This page lists the Power Query functions included in this repository, grouped b
 - [RemoveChars](RemoveChars)
 - [RemoveHTMLTags](RemoveHTMLTags)
 - [SplitAndValidate](SplitAndValidate)
+- [SplitByCharacterType](SplitByCharacterType)
 
 ## Table
 - [AddRandomNumber](AddRandomNumber)

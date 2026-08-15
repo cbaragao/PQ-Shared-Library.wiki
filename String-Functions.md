@@ -16,6 +16,7 @@ Functions for manipulating and transforming text strings.
 | [RemoveChars](RemoveChars) | Removes unwanted characters from a string based on configurable character category options. |
 | [RemoveHTMLTags](RemoveHTMLTags) | Strips HTML tags from a string and returns plain text content. |
 | [SplitAndValidate](SplitAndValidate) | Splits text by a delimiter and validates each segment against named pattern rules. |
+| [SplitByCharacterType](SplitByCharacterType) | Tokenizes text into runs of Alpha, Numeric, and Special characters. |
 
 ## Navigation
 
