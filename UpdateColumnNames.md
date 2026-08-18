@@ -53,10 +53,6 @@ Col_A  Col_B
 
 Text.Proper is applied after the replacement, so the final column names will have the first letter of each word capitalized.
 
-## Related Functions
-
-- [RoundColumns](RoundColumns)
-
 ## Navigation
 
 - [Back to Table Functions](Table-Functions)

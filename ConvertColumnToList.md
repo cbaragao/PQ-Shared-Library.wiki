@@ -54,7 +54,6 @@ All column values are cast to 	ype text before returning.
 ## Related Functions
 
 - [ConvertListToText](ConvertListToText)
-- [RoundColumns](RoundColumns)
 
 ## Navigation
 

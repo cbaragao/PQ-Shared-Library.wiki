@@ -22,7 +22,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [R Functions](R-Functions) | 2 | R-integrated regression and prediction |
 | [SQL Functions](SQL-Functions) | 1 | Native SQL query execution |
 | [String Functions](String-Functions) | 7 | Text manipulation and encoding |
-| [Table Functions](Table-Functions) | 5 | Table transformation and enrichment |
+| [Table Functions](Table-Functions) | 5 | Table transformation, comparison, and enrichment |
 | [Utility Functions](Utility-Functions) | 4 | Control flow, batching, and metadata |
 | [UX Functions](UX-Functions) | 10 | Color analysis and accessibility testing |
 
@@ -58,7 +58,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [NewRandomNumbers](NewRandomNumbers) | Math | Generates a sorted list of distinct reproducible random integers. |
 | [RemoveChars](RemoveChars) | String | Removes unwanted characters from text based on configurable options. |
 | [RemoveHTMLTags](RemoveHTMLTags) | String | Strips HTML tags and returns plain text content. |
-| [RoundColumns](RoundColumns) | Table | Rounds all numeric columns to a specified number of decimal places. |
+| [GetSchemaComparison](GetSchemaComparison) | Table | Compares the column schemas of two tables. |
 | [SelectCase](SelectCase) | Utility | Evaluates predicates and returns the matching result (switch/case). |
 | [SelectDynamicList](SelectDynamicList) | Utility | Selects items from a list using individual values or range notation. |
 | [SplitAndValidate](SplitAndValidate) | String | Splits text and validates each segment against named pattern rules. |
