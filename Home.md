@@ -22,7 +22,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [R Functions](R-Functions) | 2 | R-integrated regression and prediction |
 | [SQL Functions](SQL-Functions) | 1 | Native SQL query execution |
 | [String Functions](String-Functions) | 7 | Text manipulation and encoding |
-| [Table Functions](Table-Functions) | 5 | Table transformation, comparison, and enrichment |
+| [Table Functions](Table-Functions) | 6 | Table transformation, comparison, and enrichment |
 | [Utility Functions](Utility-Functions) | 4 | Control flow, batching, and metadata |
 | [UX Functions](UX-Functions) | 10 | Color analysis and accessibility testing |
 
@@ -46,6 +46,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [GetFileText](GetFileText) | String | Reads a file and returns its content as a text string. |
 | [GetFunctionMetadata](GetFunctionMetadata) | Utility | Retrieves name or description metadata for a Power Query function. |
 | [GetHexValue](GetHexValue) | UX | Converts RGB values (0–255) to a hex color code. |
+| [GetKeyCandidates](GetKeyCandidates) | Table | Analyzes table columns for uniqueness and classifies single and composite key candidates. |
 | [GetLinearModelCoefficients](GetLinearModelCoefficients) | R | Performs GLM regression in R and returns coefficient statistics. |
 | [GetLuminosity](GetLuminosity) | UX | Calculates the HSL lightness of a hex color. |
 | [GetMedianAspectRatio](GetMedianAspectRatio) | UX | Computes median slope and aspect ratio between two series. |

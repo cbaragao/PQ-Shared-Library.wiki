@@ -37,6 +37,7 @@ This page lists the Power Query functions included in this repository, grouped b
 - [AddRandomNumber](AddRandomNumber)
 - [ConvertColumnToList](ConvertColumnToList)
 - [ConvertDateTimeZoneToDate](ConvertDateTimeZoneToDate)
+- [GetKeyCandidates](GetKeyCandidates)
 - [GetSchemaComparison](GetSchemaComparison)
 - [UpdateColumnNames](UpdateColumnNames)
 

@@ -13,6 +13,7 @@ Functions for transforming, reshaping, and enriching Power Query tables.
 | [AddRandomNumber](AddRandomNumber) | Adds a reproducible Random column to a table using a seed value. |
 | [ConvertColumnToList](ConvertColumnToList) | Converts a table column to a list of text values. |
 | [ConvertDateTimeZoneToDate](ConvertDateTimeZoneToDate) | Converts all datetime/datetimezone columns to date type. |
+| [GetKeyCandidates](GetKeyCandidates) | Analyzes table columns for uniqueness and classifies single and composite key candidates. |
 | [GetSchemaComparison](GetSchemaComparison) | Compares the column schemas of two tables and classifies each column as Match, Added, Removed, or Type Changed. |
 | [UpdateColumnNames](UpdateColumnNames) | Replaces text in column names and applies proper case formatting. |
 
