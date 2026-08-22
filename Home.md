@@ -22,7 +22,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [R Functions](R-Functions) | 2 | R-integrated regression and prediction |
 | [SQL Functions](SQL-Functions) | 1 | Native SQL query execution |
 | [String Functions](String-Functions) | 7 | Text manipulation and encoding |
-| [Table Functions](Table-Functions) | 6 | Table transformation, comparison, and enrichment |
+| [Table Functions](Table-Functions) | 7 | Table transformation, comparison, and enrichment |
 | [Utility Functions](Utility-Functions) | 4 | Control flow, batching, and metadata |
 | [UX Functions](UX-Functions) | 10 | Color analysis and accessibility testing |
 
@@ -41,6 +41,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [GetColorScheme](GetColorScheme) | UX | Retrieves a color scheme from The Color API. |
 | [GetCompColor](GetCompColor) | UX | Calculates the complementary color for a hex code. |
 | [GetConfidenceInterval](GetConfidenceInterval) | Math | Calculates confidence interval range from z-score and standard deviation. |
+| [GetDataQualityMetrics](GetDataQualityMetrics) | Table | Calculates column-level data quality metrics including Null %, Distinct %, Blank %, Error %, and Quality score. |
 | [GetErlangC](GetErlangC) | Math | Calculates call center agent requirements using Erlang C. |
 | [GetFactors](GetFactors) | Math | Returns all factors of a given number as a sorted list. |
 | [GetFileText](GetFileText) | String | Reads a file and returns its content as a text string. |

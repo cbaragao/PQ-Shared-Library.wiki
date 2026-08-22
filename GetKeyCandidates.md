@@ -56,6 +56,7 @@ Buffers the source table once so repeated profiling and per-pair scans don't re-
 
 ## Related Functions
 
+- [GetDataQualityMetrics](GetDataQualityMetrics)
 - [GetSchemaComparison](GetSchemaComparison)
 - [UpdateColumnNames](UpdateColumnNames)
 

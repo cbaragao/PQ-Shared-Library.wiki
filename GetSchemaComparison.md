@@ -63,6 +63,7 @@ Uses a full outer join on column name, so every column present in either table a
 
 ## Related Functions
 
+- [GetDataQualityMetrics](GetDataQualityMetrics)
 - [UpdateColumnNames](UpdateColumnNames)
 - [ConvertColumnToList](ConvertColumnToList)
 
