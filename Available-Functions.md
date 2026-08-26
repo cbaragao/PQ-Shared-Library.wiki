@@ -27,6 +27,7 @@ This page lists the Power Query functions included in this repository, grouped b
 ## String
 - [ConvertListToText](ConvertListToText)
 - [ConvertToEncodedText](ConvertToEncodedText)
+- [ConvertToMaskedText](ConvertToMaskedText)
 - [GetFileText](GetFileText)
 - [RemoveChars](RemoveChars)
 - [RemoveHTMLTags](RemoveHTMLTags)

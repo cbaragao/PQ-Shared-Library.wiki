@@ -12,6 +12,7 @@ Functions for manipulating and transforming text strings.
 |----------|-------------|
 | [ConvertListToText](ConvertListToText) | Converts list values to text and joins non-null, non-empty values with a separator. |
 | [ConvertToEncodedText](ConvertToEncodedText) | Encodes each character in a string as its 3-digit ASCII number. |
+| [ConvertToMaskedText](ConvertToMaskedText) | Masks characters strictly between two boundary positions in a string. |
 | [GetFileText](GetFileText) | Reads a file and returns all lines as a single text string. |
 | [RemoveChars](RemoveChars) | Removes unwanted characters from a string based on configurable character category options. |
 | [RemoveHTMLTags](RemoveHTMLTags) | Strips HTML tags from a string and returns plain text content. |

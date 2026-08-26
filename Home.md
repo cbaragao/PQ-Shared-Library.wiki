@@ -21,7 +21,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [Math Functions](Math-Functions) | 6 | Statistics, probability, and math |
 | [R Functions](R-Functions) | 2 | R-integrated regression and prediction |
 | [SQL Functions](SQL-Functions) | 1 | Native SQL query execution |
-| [String Functions](String-Functions) | 7 | Text manipulation and encoding |
+| [String Functions](String-Functions) | 8 | Text manipulation and encoding |
 | [Table Functions](Table-Functions) | 7 | Table transformation, comparison, and enrichment |
 | [Utility Functions](Utility-Functions) | 4 | Control flow, batching, and metadata |
 | [UX Functions](UX-Functions) | 10 | Color analysis and accessibility testing |
@@ -36,6 +36,7 @@ Each function is available as a standalone .pq file in the repository. To use a 
 | [ConvertDateTimeZoneToDate](ConvertDateTimeZoneToDate) | Table | Converts datetime/datetimezone columns to date type. |
 | [ConvertListToText](ConvertListToText) | String | Joins non-null list values into a text string. |
 | [ConvertToEncodedText](ConvertToEncodedText) | String | Encodes each character as its 3-digit ASCII number. |
+| [ConvertToMaskedText](ConvertToMaskedText) | String | Masks characters strictly between two boundary positions in a string. |
 | [ConvertToRoundedDateTime](ConvertToRoundedDateTime) | DateTime | Rounds a datetime to the nearest minute interval. |
 | [GetColorHue](GetColorHue) | UX | Calculates the hue (0–360°) of a hex color. |
 | [GetColorScheme](GetColorScheme) | UX | Retrieves a color scheme from The Color API. |

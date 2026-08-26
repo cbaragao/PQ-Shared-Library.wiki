@@ -58,6 +58,7 @@ Use keep_chars to preserve specific characters (e.g., "@.") even when their cate
 ## Related Functions
 
 - [ConvertToEncodedText](ConvertToEncodedText)
+- [ConvertToMaskedText](ConvertToMaskedText)
 - [RemoveHTMLTags](RemoveHTMLTags)
 
 ## Navigation

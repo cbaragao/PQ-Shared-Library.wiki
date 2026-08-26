@@ -76,6 +76,7 @@ The number of rules must match the number of segments produced by splitting the 
 ## Related Functions
 
 - [ConvertListToText](ConvertListToText)
+- [ConvertToMaskedText](ConvertToMaskedText)
 
 ## Navigation
 
